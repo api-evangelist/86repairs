@@ -66,7 +66,7 @@
 
 86 Repairs is a restaurant equipment repair and maintenance (R&M) management platform founded in 2018 in Chicago by Daniel Estrada and Joe Gallagher. It manages the repair lifecycle for restaurant operators — 24/7 intake and troubleshooting, warranty verification, dispatch to a vetted service provider network, preventative maintenance scheduling, equipment and asset inventory, invoice assurance and R&M spend analytics — and is used by operators and franchisees of brands including McDonald's, Wendy's, Taco Bell, Jersey Mike's, Five Guys and Wingstop. The product is delivered as an end-user web portal (portal.86repairs.com) and iOS/Android mobile apps, backed by a private NestJS service at eightysix-api.86repairs.com; it is not offered as a developer platform. Parts Town, the Addison, Illinois OEM foodservice parts distributor, acquired 86 Repairs in June 2026 to connect parts availability with repair and service workflows. As of this profile 86 Repairs publishes no public API: no developer portal, no API reference, no OpenAPI/AsyncAPI/GraphQL contract, no SDK or package on any public registry, no webhook catalog, no MCP server and no A2A agent card were found on any host it controls.
 
-**Areas:** Restaurant · Food Service · Facilities Management · Maintenance · Field Service · Equipment · Asset Management · Hospitality · Vendor Management · No Developer Program
+**Areas:** Restaurant · Food Service · Facilities Management · Maintenance · Field Service Management · Equipment · Asset Management · Hospitality · Vendor Management
 
 ## 86 Repairs on APIs.io
 
@@ -80,19 +80,19 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [86Repairs Domain Security](https://apis.io/security/86repairs/86repairs-domain-security/)
+- [86 Repairs Domain Security](https://apis.io/security/86repairs/86repairs-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [86Repairs Plans Pricing](https://apis.io/plans/86repairs/86repairs-plans-pricing/)
+- [86 Repairs Plans Pricing](https://apis.io/plans/86repairs/86repairs-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [86Repairs Rate Limits](https://apis.io/rate-limits/86repairs/86repairs-rate-limits/)
+- [86 Repairs Rate Limits](https://apis.io/rate-limits/86repairs/86repairs-rate-limits/)
 
 ## Where to find this API
 
@@ -106,7 +106,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 11.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 11.5** — emerging · rubric 0.28.1 · scored 2026-11-21
 
 | Facet | Score |
 |---|---|
@@ -115,9 +115,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 7.1 |
-| Access clarity | 27.6 |
+| Access clarity | 31.9 |
 
-**Agent readiness 5.4** — agent-aware
+**Agent readiness 5.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -140,8 +140,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
 
-**Regulatory alignment 13.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 7.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/86repairs/](https://apis.io/providers/86repairs/).
 
